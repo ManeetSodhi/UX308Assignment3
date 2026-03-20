@@ -47,7 +47,7 @@ export default function MessageBubble({direction, text}) {
   },
 
   messageBubbleRight: {
-    backgroundColor: '#66db30'
+    backgroundColor: '#ff82a5'
   },
 
   messageBubbleTextRight: {

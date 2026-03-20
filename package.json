@@ -27,6 +27,7 @@
     "vite-plugin-rnw": "^0.0.11"
   },
   "dependencies": {
+    "node": "^25.8.1",
     "react-native-paper": "^5.15.0"
   }
 }
